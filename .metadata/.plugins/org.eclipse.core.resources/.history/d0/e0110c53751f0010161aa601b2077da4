@@ -1,0 +1,32 @@
+class Area
+{
+	int area,length,breadth;
+	void setDim(int length,int breadth)
+	{
+		this.length=length;
+		this.breadth=breadth;
+	}
+	int getArea()
+	{
+		return length*breadth;
+	}
+}
+public class C01 {
+
+	public static void main(String[] args)
+	{
+
+		Area a1=new Area();
+		a1.setDim(5,2);
+		a1.getArea();
+		
+	}
+
+}
+/*
+Write a program to print the area of a rectangle by creating a class named 'Area' having two methods.
+ First method named as 'setDim' takes 
+ length and breadth of rectangle as parameters and the second method named as 'getArea' 
+ returns the area of the rectangle.
+ Length and breadth of rectangle are entered through keyboard.
+*/

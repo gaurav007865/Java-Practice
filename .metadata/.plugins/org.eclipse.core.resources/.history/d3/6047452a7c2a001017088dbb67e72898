@@ -1,0 +1,21 @@
+
+public class Menus
+{
+	void menu()
+	{
+		System.out.println("1 - Name of depositor");
+		System.out.println("2 - Address of depositor");
+		System.out.println("3 - Type of account");
+		System.out.println("4 - Balance in account");
+		System.out.println("5 - Number of transactions");
+		System.out.println("Enter Your Choice: ");
+		
+	}
+}
+/*i=1000;
+
+String c=("BA"+1000);
+i++;
+
+user:
+	BA1000*/

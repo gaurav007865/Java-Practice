@@ -1,0 +1,48 @@
+import java.util.Scanner;
+
+public class Main 
+{
+	
+	public static void main(String[] args)
+	{	int choice,Ano=1000;
+	String acn="BA",Aa="!";
+		Menus m =new Menus();
+		Scanner s = new Scanner(System.in);
+		do
+		{
+			m.menu();
+			choice=Integer.parseInt(s.nextLine());
+			switch(choice)
+			{
+			
+			case 1:
+				for(int i=0;i<1;i++)
+				{
+					Aa=(acn+Ano);
+					Ano++;
+				}
+				
+
+				
+				break;
+			case 2:
+				for(int j=0;j<1;j++)
+				{
+					System.out.println(Aa);
+
+				}
+				break;
+			case 3:
+				break;
+			case 4:
+				break;
+			case 5:
+				break;
+			case 0:
+				break;
+			}
+		}while(choice!=0);
+		
+		
+	}
+}

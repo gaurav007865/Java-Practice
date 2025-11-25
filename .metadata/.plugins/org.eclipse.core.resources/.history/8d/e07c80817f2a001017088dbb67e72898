@@ -1,0 +1,56 @@
+import java.util.Scanner;
+
+public class Main 
+{
+	
+	public static void main(String[] args)
+	{	int choice,x=0,n=1;
+		String st="BA";
+		String stt="Not set yet";
+		int I=1000;
+		Menus m =new Menus();
+		BankAccount ba[]=new BankAccount[50];
+		Scanner s = new Scanner(System.in);
+		do
+		{
+			m.menu();
+			choice=Integer.parseInt(s.nextLine());
+			switch(choice)
+			{
+			
+			case 1:
+				for(int i=x;i<x+n;i++)
+				{
+					stt=st+I;
+					ba[i]=new BankAccount();
+					ba[i].operation();
+					System.out.println(stt);
+					I++;
+				}
+				x=x+n;
+				break;
+			case 2:
+				for(int j=0;j<x;j++)
+				{
+					ba[j].show();
+					System.out.println();
+				}
+				break;
+			case 3:
+				for(int k=0;k<x;k++)
+				{
+					ba[k].change();
+				}
+				break;
+			case 4:
+				break;
+			case 5:
+				break;
+			case 0:
+				break;
+			}
+		}while(choice!=0);
+		
+		
+	}
+}

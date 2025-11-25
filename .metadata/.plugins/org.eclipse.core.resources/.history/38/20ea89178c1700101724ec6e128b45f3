@@ -1,0 +1,97 @@
+import java.util.Scanner;
+
+public class Main4
+{
+
+	public static void main(String[] args)
+	{
+		int limit=5;
+		Scanner s = new Scanner(System.in);
+		
+		String st[]=new String[limit];
+		String str=new String();
+		String rem[]=new String[limit];
+		
+		System.out.println("Enter String: ");
+		for(int i=0;i<st.length;i++)
+		{
+			st[i]=s.nextLine();
+		}
+		System.out.println("Enter Number to Add: ");
+		str=s.nextLine();
+		
+		for(String x:st)
+		{
+			System.out.println(x);	
+		}
+		System.out.println(str);
+		
+		System.out.println("Enter Number For Remove: ");
+		for(int j=0;j<rem.length;j++)
+		{
+			rem[j]=s.nextLine();
+			if(rem[j].equals(st))
+			{
+				st[j]=null;
+			}
+		}
+		System.out.println(rem);
+	}
+}
+//Write a Java program to 
+//remove/insert a specific element from an array. 
+	/*
+	int limit=5,choice=0,no=0;
+		
+		Scanner s = new Scanner(System.in);
+		
+		String st[]= new String[limit];
+		String insert;
+		String I=null;
+		String delete;
+		System.out.println("Enter Data: ");
+		for(int i=0;i<st.length;i++)
+		{
+			st[i]=s.nextLine();
+			
+		}
+		System.out.println("1. Insert");
+		System.out.println("2. Delete");
+		System.out.println("Enter Your Choice: ");
+		choice=Integer.parseInt(s.nextLine());
+		switch(choice)
+		{
+		case 1:
+			System.out.println("Enter Number of data to insert: ");
+			no=Integer.parseInt(s.nextLine());
+			for(int j=0;j<no;j++)
+			{
+				
+				System.out.println("Enter Data to be insert: ");
+				insert=s.nextLine();
+				
+				I+=st[j];
+			}
+			break;
+		case 2:
+			System.out.println("Delete");
+			System.out.println("Enter Data to be delete: ");
+			delete=s.nextLine();
+			if(st.equals(delete))
+			{
+				st=null;
+			}
+			
+			break;
+		default:
+			System.out.println("Invalid");
+				break;
+		}
+		for(String x:st)
+		{
+			System.out.println(x);
+		}
+		
+		
+	}
+	*/

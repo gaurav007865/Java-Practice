@@ -1,0 +1,14 @@
+
+public class Menus
+{
+	void menu()
+	{
+		System.out.println("1 - Create depositor");//name,actype,address,no of transections
+		System.out.println("2 - Change Address");//change address
+		System.out.println("3 - Widrawl");//saving /current
+		System.out.println("4 - Deposit amount");//
+		System.out.println("5 - Number of transactions");//8-9;
+		System.out.println("Enter Your Choice: ");
+		
+	}
+}

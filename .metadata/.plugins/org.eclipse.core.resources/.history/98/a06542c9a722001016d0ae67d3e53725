@@ -1,0 +1,262 @@
+
+import java.util.Scanner;
+
+public class Main1 {
+
+	public static void main(String[] args) 
+	{	int choice,i=0,j=0;
+	int x=500;
+	
+		
+		Scanner s = new Scanner(System.in);
+		
+		Operations op[]=new Operations[x];
+		Prints p=new Prints();
+		System.out.println("WELCOME TO BANK ACCOUNT SYSTEM");
+		do
+		{
+			op[i]=new Operations();
+			p.P1();
+			choice=Integer.parseInt(s.nextLine());
+			
+			switch(choice)
+			{
+			case 1:
+				System.out.println("---CREATE NEW ACCOUNT---");
+				
+					op[i]=new Operations();
+					op[i].createACC();
+		          i++;
+				
+				break;
+			case 2:
+				System.out.println("---LOGIN---");
+				do
+				{
+					op[j].Login();
+					j++;	
+				}while(op[j].choice02!=0);
+				
+				
+				
+				break;
+			case 0:
+				System.out.println("---EXIT---");
+				op[0].show();
+				op[1].show();
+				
+				break;
+			}
+			
+			
+		}while(choice!=0);
+		
+		
+	}
+
+}
+/*
+WELCOME TO BANK ACCOUNT SYSTEM
+
+1. CREATE NEW ACCOUNT
+2. LOGIN
+0. EXIT
+
+ENTER YOUR CHOICE : 1
+
+----CREATE ACCOUNT----
+
+First Name : Chandrakant
+ok..
+
+Last Name : Bobade
+ok..
+
+Mother Name : Prabhawati
+ok..
+
+Address : Nagpur
+ok..
+
+Select Account Type :
+1. Saving Account
+2. Current Account
+0. Back to Main Menu
+
+Choice : 1
+
+Saving Account ok..
+
+Create UserName: hero
+Create Password: 123
+
+ACCOUNT CREATED SUCCESSFULLY....!
+
+1. CREATE NEW ACCOUNT
+2. LOGIN
+0. EXIT
+ENTER YOUR CHOICE : 2
+
+---- ACCOUNT LOGIN ----
+
+UserName : hero
+Password : 123
+
+LOGIN SUCCESSFUL....
+
+
+Welcome Chandrakant,
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 1
+
+--- BALANCE DASHBOARD ---
+
+SNo  TRANSACTION         AMOUNT
+1.   DEPOSIT            2000.00
+2.   WITHDRAWAL         -500.00
+3.   TRANSFER TO XYZ   -1000.00
+-------------------------------
+    ACCOUNT BALANCE : 500.00
+
+OK...
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 2
+
+--- DEPOSIT CASH ---
+
+CUREENT BALANCE : 500.00
+ENTER DEPOSIT AMOUNT : 2000.00
+
+CASH DEPOSIT SUCCESSFUL....
+
+OK..
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 3
+
+--- WITHDRAWAL CASH ---
+ 
+CUREENT BALANCE : 2500.00
+ENTER WITHDRAWAL AMOUNT : 1000.00
+
+CASH WITHDRAWAL SUCCESSFUL....
+
+OK...
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 4
+
+--- TRANSFER MONEY ---
+
+CUREENT BALANCE : 1500.00
+
+ENTER THE AMOUNT TO BE TRANSFERRED
+1000.00
+
+TRANSFERRED TO (username of person)
+pooja22
+
+
+AMOUNT SUCCESSFULLY TRANSFERRED....
+
+OK...
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 4
+
+--- ACCOUNT INFO ---
+
+AccountType : Saving Account
+UserName    : hero
+Password    : 123
+
+First Name  : Chandrakant
+Last Name   : Bobade
+Mother Name : Prabhawati
+Address     : Nagpur
+
+ok..
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 4
+
+--- UPDATE INFO ---
+
+1. AccountType
+2. UserName
+3. Password
+4. First Name
+5. Last Name
+6. Mother Name
+7. Address
+
+Choice : 2
+
+--- USERNAME CHANGE ---
+
+Current name is hero
+Enter new Name : hero22
+
+Do you really want to chnage hero to hero22 (y/n)
+Choice : y
+
+...ok Name Updated
+
+
+1. CHECK BALANCE
+2. DEPOSIT CASH
+3. WITHDRAWAL CASH            
+4. TRANSFER MONEY
+5. ACCOUNT INFO
+6. UPDATE INFO
+0. EXIT
+
+Choice : 0
+
+T H A N K  Y O U !
+FOR USING SYSTEM
+*/

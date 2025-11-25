@@ -1,0 +1,53 @@
+import java.util.Scanner;
+
+public class BankAccount 
+{
+	String name,address,Actype,n_address;
+	int choice01;
+	Scanner s1=new Scanner(System.in);
+	void operation()
+	{
+		System.out.println("Enter Your Name: ");
+		name=s1.nextLine();
+		System.out.println("Enter Address: ");
+		address=s1.nextLine();
+		
+		System.out.println("---Enter Account Type---");
+		System.out.println("1. Saving");
+		System.out.println("2. Current");
+		System.out.println("Enter Your Choice: ");
+		choice01=Integer.parseInt(s1.nextLine());
+		switch(choice01)
+		{
+		case 1:
+			System.out.println("Saving Account Ok...");
+			Actype="Saving";
+			break;
+		case 2:
+			System.out.println("Current Account OK...");
+			Actype="Current";
+			break;
+			default:
+				System.out.println("Invalid Choice");
+				break;
+		}
+		change();
+		
+		
+	}
+	void change()
+	{
+		System.out.println("Enter New Address: ");
+		n_address=s1.nextLine();
+		address=n_address;
+	}
+	
+	void show()
+	{
+		System.out.println("Name: "+name);
+		System.out.println("Address: "+address);
+		System.out.println("Account Type: "+Actype);
+		System.out.println("No Of Transactions: ");
+	}
+}
+//name,actype,address,no of transections

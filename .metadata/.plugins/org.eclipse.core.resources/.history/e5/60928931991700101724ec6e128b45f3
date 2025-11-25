@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class Test1 {
+
+	public static void main(String[] args) 
+	{
+		Scanner s = new Scanner(System.in);
+
+		
+		int arr[]={1,2,3,4,5};
+		for(int x=arr.length;x>0;x--)
+		{
+			System.out.println(x);
+		}
+		
+		
+	}
+
+}

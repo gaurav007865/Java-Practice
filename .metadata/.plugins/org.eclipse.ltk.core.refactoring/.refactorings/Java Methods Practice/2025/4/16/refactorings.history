@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Main06&apos; to &apos;Contains&apos;&#x0D;&#x0A;- Original project: &apos;Java Methods Practice&apos;&#x0D;&#x0A;- Original element: &apos;Main06&apos;&#x0D;&#x0A;- Renamed element: &apos;Contains&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Main06&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{Main06.java[Main06" matchStrategy="1" name="Contains" qualified="false" references="true" similarDeclarations="false" stamp="1744902056338" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,38 @@
+import java.util.Scanner;
+
+public class P05 {
+
+	public static void main(String[] args) {
+
+		Scanner s = new Scanner(System.in);
+		int l=0;
+		
+		System.out.println("Enter Limit : ");
+		l=Integer.parseInt(s.nextLine());
+		
+		int r[]=new int[5];
+		int r1[]=new int{1,2,3,4,5};
+		
+		
+		for(int i=1;i<=l;i++)
+		{
+			System.out.println("Enter Roll : ");
+			r[i]=Integer.parseInt(s.nextLine());
+			
+			
+			for(int j=1;j<=l;j++)
+			{
+				//r[i]=r[j];
+				
+				if(r[i]==r[j])
+				{
+					System.out.println("Duplicate Found "+r[i]);
+				}
+				
+			}
+			
+		}
+		
+	}
+
+}

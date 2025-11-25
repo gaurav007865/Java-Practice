@@ -1,0 +1,37 @@
+class Student
+{
+	String ph="1234567891";
+	String name="Sam";
+	int roll=12;
+	void setf()
+	{
+		System.out.println("Phone no: "+ph+"Name: "+name+"Roll: "+roll);
+		
+	}
+	void setf2()
+	{String ph="9876543219";
+	String name="John";
+	int roll=13;
+		
+		System.out.println("Phone no: "+ph+"Name: "+name+"Roll: "+roll);
+	}
+	
+	
+}
+
+
+public class C03 {
+
+	public static void main(String[] args) {
+
+		
+	}
+
+}
+/*
+Assign and print the roll number
+, phone number and address of two students having names 
+"Sam" and "John" respectively by creating two objects of class 'Student'.
+
+
+*/

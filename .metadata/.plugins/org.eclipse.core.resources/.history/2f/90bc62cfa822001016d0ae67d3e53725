@@ -1,0 +1,170 @@
+import java.util.Scanner;
+public class Operations
+{
+	String F_NAME,M_NAME,L_NAME,ADDRESS,USERNAME,PASSWORD,ACTYPE;
+	int choice01,choice02;
+	int DEPOSIT=0,WITHDRAWL=0;
+	int DEPOSIT1=0,WITHDRAWL1=0;
+	String L_USERNAME,L_PASSWORD;
+	Scanner s1 = new Scanner(System.in);
+	Operations()
+	{
+		F_NAME=M_NAME=L_NAME=ADDRESS=USERNAME=PASSWORD=ACTYPE="Not Set yet";
+	}
+	void createACC()
+	{
+		
+		System.out.println("First NAME :");
+		F_NAME=s1.nextLine();
+		System.out.println("OK...");
+		
+		System.out.println("LAST NAME :");
+		L_NAME=s1.nextLine();
+		System.out.println("OK...");
+		
+		System.out.println("MOTHER NAME :");
+		M_NAME=s1.nextLine();
+		System.out.println("OK...");
+		
+		System.out.println("ADDRESS :");
+		ADDRESS=s1.nextLine();
+		System.out.println("OK...");
+		
+		System.out.println("Select Account Type :");
+		System.out.println("1. Saving Account");
+		System.out.println("2. Current Account");
+		System.out.println("0. Back to Main Menu");
+
+		System.out.println("Choice : ");
+		choice01=Integer.parseInt(s1.nextLine());
+		switch(choice01)
+		{
+		case 1:
+			System.out.println("Saving Account ok..");
+
+			System.out.println("Create UserName: ");
+			USERNAME=s1.nextLine();
+			System.out.println("Create Password: "); 
+			PASSWORD=s1.nextLine();
+			ACTYPE="Saving";
+			System.out.println("ACCOUNT CREATED SUCCESSFULLY....!");
+			break;
+		case 2:
+			System.out.println("Current Account ok..");
+
+			System.out.println("Create UserName: ");
+			USERNAME=s1.nextLine();
+			System.out.println("Create Password: "); 
+			PASSWORD=s1.nextLine();
+			ACTYPE="Current";
+			System.out.println("ACCOUNT CREATED SUCCESSFULLY....!");
+			break;
+		case 0:
+			System.out.println("---BACKED TO MAIN MENU---");
+			break;
+			default:
+				System.out.println("INVALID__!");
+				break;
+		}
+			
+		
+		
+	}
+	void dashboard()
+	{
+		System.out.println("1. CHECK BALANCE ");
+		System.out.println("2. DEPOSIT CASH ");
+		System.out.println("3. WITHDRAWAL CASH ");            
+		System.out.println("4. TRANSFER MONEY ");
+		System.out.println("5. ACCOUNT INFO ");
+		System.out.println("6. UPDATE INFO ");
+		System.out.println("0. EXIT ");
+		System.out.println("Enter Your choice: ");
+
+	}
+	void Login()
+	{
+		System.out.println("Enter Username: ");
+		L_USERNAME=s1.nextLine();
+		System.out.println("Enter Password: ");
+		L_PASSWORD=s1.nextLine();
+		if(L_USERNAME.equals(USERNAME))
+		{
+			if(L_PASSWORD.equals(PASSWORD))
+			{
+				System.out.println("LOGIN SUCCESSFUL..");
+				System.out.println("Welcome "+F_NAME);
+				do
+				{
+				dashboard();
+				choice02=Integer.parseInt(s1.nextLine());
+				
+				
+				switch(choice02)
+				{
+				case 1:
+					
+					System.out.println("--- BALANCE DASHBOARD ---");
+
+					System.out.println("SNo  TRANSACTION         AMOUNT");
+					System.out.println("1.   DEPOSIT            "+DEPOSIT1);
+					System.out.println("2.   WITHDRAWAL         ");
+					System.out.println("3.   TRANSFER TO XYZ   ");
+					System.out.println("-------------------------------");
+					System.out.println("  ACCOUNT BALANCE : ");
+					System.out.println("OK...");
+					
+					break;
+				case 2:
+					System.out.println("--- DEPOSIT CASH ---");
+					System.out.println("Enter Deposit Cash: ");
+					DEPOSIT=Integer.parseInt(s1.nextLine());
+					DEPOSIT1=DEPOSIT1+DEPOSIT;
+					
+					
+					
+					
+					
+					break;
+				case 3:
+					System.out.println("---WITHDRAWL CASH---");
+					System.out.println("Enter Withdrawl Cash: ");
+					WITHDRAWL=Integer.parseInt(s1.nextLine());
+					WITHDRAWL1=DEPOSIT1-WITHDRAWL;
+					if(WITHDRAWL>DEPOSIT1)
+					{
+						System.out.println("You Dont Have more Money..!");
+					}
+					
+					
+					
+					
+					
+					break;
+				case 4:
+					break;
+				case 5:
+					break;
+				case 6:
+					break;
+				case 0:
+					break;
+					default:
+						break;
+				
+				}
+				}while(choice02!=0);
+			}
+		}
+	}
+	
+	
+	void show()
+	{
+		System.out.println("NAME :"+F_NAME);
+		System.out.println("LAST NAME :"+L_NAME);
+		System.out.println("MOTHER NAME :"+M_NAME);
+		System.out.println("ADDRESS :"+ADDRESS);
+		System.out.println("ACCOUNT TYPE :"+ACTYPE);
+	}
+}

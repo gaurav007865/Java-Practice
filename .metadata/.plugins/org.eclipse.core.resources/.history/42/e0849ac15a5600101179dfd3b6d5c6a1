@@ -1,0 +1,35 @@
+import java.util.Scanner;
+
+public class P05 {
+
+	public static void main(String[] args) {
+
+		Scanner s = new Scanner(System.in);
+		int r=0;
+		
+		System.out.println("Enter Limit : ");
+		r=Integer.parseInt(s.nextLine());
+		int roll[]=new int[5];
+		
+		
+		for(int i=1;i<=r;i++)
+		{
+			roll[]= new roll[i];
+			System.out.println("Enter Roll "+i+" : ");
+			roll[i]=Integer.parseInt(s.nextLine());
+			
+			for(int j=1;j<=r;j++)
+			{
+				
+				
+				if(roll[i]==roll[j])
+				{
+					System.out.println("Duplicate Number : "+roll[j]);
+				}
+			}
+			
+		}
+		
+	}
+
+}
